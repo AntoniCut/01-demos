@@ -2,7 +2,7 @@
 
 ## Project shape
 - Single static demo: one file, `index.html`, served as-is. No build step, no `package.json`, no bundler, no test runner, no linter, no CI.
-- `README.md` lists Tailwind/CSS/JS but none of them are wired up — `index.html` uses only an inline `<style>` block. Do not assume any toolchain exists.
+- `index.html` loads Tailwind v4 via the Play CDN (no Node/build). README also lists plain CSS and JavaScript, which are still not wired up. Do not assume any toolchain exists.
 
 ## Commands
 - There is nothing to install, build, or test. Skip `npm`/`pnpm`/`pip` workflows unless the user explicitly asks you to add tooling.
