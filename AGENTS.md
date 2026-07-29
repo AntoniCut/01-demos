@@ -1,0 +1,18 @@
+# AGENTS.md
+
+## Project shape
+- Single static demo: one file, `index.html`, served as-is. No build step, no `package.json`, no bundler, no test runner, no linter, no CI.
+- `README.md` lists Tailwind/CSS/JS but none of them are wired up — `index.html` uses only an inline `<style>` block. Do not assume any toolchain exists.
+
+## Commands
+- There is nothing to install, build, or test. Skip `npm`/`pnpm`/`pip` workflows unless the user explicitly asks you to add tooling.
+- To preview locally, open `index.html` in a browser, or run e.g. `python3 -m http.server` from the repo root.
+
+## Conventions
+- User-facing content is in Spanish (`<html lang="es">`). Keep UI text in Spanish unless told otherwise.
+- If Tailwind is requested, add it via the Play CDN `<script>` tag in `index.html` — do not introduce a Node toolchain without confirmation.
+- Keep changes scoped to `index.html` unless the user asks for new files.
+
+## Out of scope
+- No tests to run, no lint to satisfy, no typecheck.
+- No branch/PR/release process defined — `master` is the only branch.
