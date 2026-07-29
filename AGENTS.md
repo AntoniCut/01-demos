@@ -10,8 +10,12 @@
 
 ## Conventions
 - User-facing content is in Spanish (`<html lang="es">`). Keep UI text in Spanish unless told otherwise.
+- Commit messages are Spanish (see `git log`).
 - If Tailwind is requested, add it via the Play CDN `<script>` tag in `index.html` — do not introduce a Node toolchain without confirmation.
 - Keep changes scoped to `index.html` unless the user asks for new files.
+
+## Gotchas
+- `README.md` contact (`juanpablo.m@outlook.com`) is a tutorial leftover and does not match the git author. Do not "fix" it to align with git config — it's not authoritative project ownership.
 
 ## Out of scope
 - No tests to run, no lint to satisfy, no typecheck.
